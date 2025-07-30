@@ -1,0 +1,182 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "type_header_font_family": "oswald_n4",
+    "type_header_spacing": "0",
+    "type_header_base_size": 30,
+    "type_header_line_height": 1,
+    "type_header_capitalize": true,
+    "type_headers_align_text": true,
+    "type_base_font_family": "neue_haas_unica_n4",
+    "type_base_spacing": "25",
+    "type_base_size": 14,
+    "type_base_line_height": 1.6,
+    "type_navigation_size": 14,
+    "type_navigation_capitalize": true,
+    "type_collection_font": "body",
+    "type_collection_size": 18,
+    "button_style": "round-slight",
+    "icon_linecaps": "round",
+    "product_save_type": "percent",
+    "quick_shop_enable": true,
+    "cart_notes_enable": true,
+    "favicon": "shopify://shop_images/InUnison_FAVICON_6ea495d4-dc24-49ca-9276-cee3d74e0fc7.png",
+    "sections": {
+      "collection-header": {
+        "type": "collection-header",
+        "settings": {
+          "enable": true,
+          "collection_image_enable": true,
+          "parallax": false
+        }
+      },
+      "main-collection": {
+        "type": "main-collection",
+        "blocks": {
+          "subcollections_kXFVTy": {
+            "type": "subcollections",
+            "settings": {
+              "subcollections_per_row": 5
+            }
+          },
+          "product_grid_yVXn4w": {
+            "type": "product_grid",
+            "settings": {
+              "enable_collection_count": true,
+              "per_row": 4,
+              "rows_per_page": 7,
+              "mobile_flush_grid": false
+            }
+          }
+        },
+        "block_order": [
+          "subcollections_kXFVTy",
+          "product_grid_yVXn4w"
+        ],
+        "settings": {
+          "enable_sidebar": true,
+          "collapsed": true,
+          "filter_style": "sidebar",
+          "enable_color_swatches": false,
+          "enable_swatch_labels": true,
+          "enable_sort": true
+        }
+      },
+      "main-product": {
+        "type": "main-product",
+        "blocks": {
+          "price_hzyeDC": {
+            "type": "price",
+            "settings": {}
+          },
+          "separator_zcKWAb": {
+            "type": "separator",
+            "settings": {}
+          },
+          "variant_picker_WbKDTM": {
+            "type": "variant_picker",
+            "settings": {
+              "variant_labels": true,
+              "picker_type": "button",
+              "product_dynamic_variants_enable": true,
+              "color_swatches": false
+            }
+          },
+          "sales_point_ywqjNL": {
+            "type": "sales_point",
+            "disabled": true,
+            "settings": {
+              "icon": "globe",
+              "text": "Free worldwide shipping"
+            }
+          },
+          "inventory_status_JczewU": {
+            "type": "inventory_status",
+            "disabled": true,
+            "settings": {
+              "inventory_threshold": 10,
+              "inventory_transfers_enable": true
+            }
+          },
+          "buy_buttons_9JhVW7": {
+            "type": "buy_buttons",
+            "settings": {
+              "show_dynamic_checkout": true,
+              "surface_pickup_enable": true,
+              "show_gift_card_recipient": false
+            }
+          },
+          "description_xDNbeP": {
+            "type": "description",
+            "settings": {
+              "is_tab": false
+            }
+          },
+          "contact_pVkL6x": {
+            "type": "contact",
+            "settings": {
+              "title": "Ask a question",
+              "phone": false
+            }
+          }
+        },
+        "block_order": [
+          "price_hzyeDC",
+          "separator_zcKWAb",
+          "variant_picker_WbKDTM",
+          "sales_point_ywqjNL",
+          "inventory_status_JczewU",
+          "buy_buttons_9JhVW7",
+          "description_xDNbeP",
+          "contact_pVkL6x"
+        ],
+        "settings": {
+          "sku_enable": false,
+          "image_position": "left",
+          "image_size": "medium",
+          "product_zoom_enable": true,
+          "thumbnail_position": "beside",
+          "thumbnail_height": "flexible",
+          "thumbnail_arrows": false,
+          "mobile_layout": "partial",
+          "enable_video_looping": true,
+          "product_video_style": "muted"
+        }
+      },
+      "product-recommendations": {
+        "type": "product-recommendations",
+        "settings": {
+          "product_recommendations_heading": "You may also like",
+          "related_count": 6,
+          "products_per_row": 3
+        }
+      },
+      "recently-viewed": {
+        "type": "recently-viewed",
+        "settings": {
+          "recent_count": 5
+        }
+      },
+      "collection-return": {
+        "type": "collection-return",
+        "settings": {}
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "14710812113501315912": {
+        "type": "shopify://apps/kor-order-limit-quantity/blocks/app-embed/143c1e59-4c01-4de6-ad3e-90b86ada592d",
+        "disabled": false,
+        "settings": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{% comment %}
+  This file handles each block available on product.sections or page.sections templates.
+  Each block is a near identical duplicate of a section also available on the home page.
+  Exception is sections that had blocks become hard coded options.
+{% endcomment %}
+<div class="page-blocks">
+  {% for block in section.blocks %}
+    <div {{ block.shopify_attributes }}>
+      {% case block.type %}
+        {% when 'custom-html' %}
+          {% render 'page-block-custom-html', block: block %}
+      {% endcase %}
+    </div>
+  {% endfor %}
+</div>

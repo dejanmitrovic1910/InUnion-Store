@@ -1,0 +1,81 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "t:sections.header-group.name",
+  "sections": {
+    "announcement": {
+      "type": "announcement",
+      "blocks": {
+        "announcement-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "Customer Service:",
+            "link_text": "trace@inunisonapparel.com",
+            "link": ""
+          }
+        },
+        "announcement-1": {
+          "type": "announcement",
+          "settings": {
+            "text": "Hassle-free returns",
+            "link_text": "30-day returns",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-0",
+        "announcement-1"
+      ],
+      "settings": {
+        "announcement_compact": true
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "header-0": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "logo": "shopify://shop_images/In_Unison_MAIN_blue_02d8e1d8-a70c-4dd2-9f34-a996ec9e205a.png",
+            "logo-inverted": "shopify://shop_images/In_Unison_MAIN_white.png",
+            "logo-kids": "shopify://shop_images/In_Unison_KIDS_Horiz_cyan_v2_15757500-a338-4cdf-8b46-f24120a3057a.png",
+            "logo-tactical": "shopify://shop_images/In_Unison_TACTICAL_Horiz_BLK-color_4f19813d-d4b3-4655-bf84-4c5b09aa181a.png",
+            "desktop_logo_width": 380,
+            "mobile_logo_width": 160
+          }
+        }
+      },
+      "block_order": [
+        "header-0"
+      ],
+      "settings": {
+        "main_menu_link_list": "main-menu",
+        "hover_menu": true,
+        "mega_menu_images": true,
+        "main_menu_alignment": "center-drawer",
+        "header_style": "sticky",
+        "sticky_index": true,
+        "sticky_collection": false,
+        "toolbar_menu": "main-menu",
+        "toolbar_social": true,
+        "show_locale_selector": true,
+        "show_currency_selector": true,
+        "show_currency_flags": true
+      }
+    }
+  },
+  "order": [
+    "announcement",
+    "header"
+  ]
+}

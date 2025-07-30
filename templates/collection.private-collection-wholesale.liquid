@@ -1,0 +1,9 @@
+{%if customer.tags contains 'Wholesale' or customer.tags contains 'wholesale'%}
+  {%- section 'collection-header' -%}
+  {%- section 'main-collection' -%}
+
+{%else%}
+
+{{ pages.no-access.content }}
+
+{%endif%}

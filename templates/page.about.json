@@ -1,0 +1,129 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "slideshow-0": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "About",
+            "title_size": 80,
+            "subheading": "And optional subtext",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "slideshow-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "lazyload_images": true
+      }
+    },
+    "rich-text": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "About"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>InUnison has been in the apparel business for over 20 years. We are a one stop shop where all of your company’s uniform and accessories needs can be met and realized.</p><p>We take great pride in our work and provide top quality, competitively priced apparel. Initially servicing the State of Florida, InUnison has expanded its distribution network to include the entire United States and South America. We partner with only the best manufacturers and brands to offer a premier line of goods. Our in-house design and production teams are equipped to handle some of the most technically challenging jobs – rest assured, at InUnison your apparel needs will be met.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_and_image_ELKVjA": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/The-Ultimate-Guide-to-Selling-Clothes-Other-Apparel-Online-e1584545702128.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Our People",
+        "text": "<p>We realize that presentation is key and your employees are your front line. They represent your brand every time they greet a customer. We want them to look and feel great as they proudly display your corporate image. When customers see your employees, they will see professionalism, they will see unison, they will see and remember your brand.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_jaRJyi": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/healthcare.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "FOR EVERYONE",
+        "text": "<p>Whether outfitting your entire department of just yourself – you’ll be sure to find something that fits your needs and gives you and your company a winning image!</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow",
+    "rich-text",
+    "text_and_image_ELKVjA",
+    "text_and_image_jaRJyi"
+  ]
+}

@@ -1,0 +1,319 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "text_columns_8f86iE": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_jFNewG": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Document_c4b8eb4d-3d9d-43f9-ad02-01570d7538f8.webp",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "Groveland FD Firefighters",
+            "button_link": "shopify://collections/groveland-fire-department"
+          }
+        },
+        "text_block_mhXErR": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Document_c4b8eb4d-3d9d-43f9-ad02-01570d7538f8.webp",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "GROVELAND FD LIEUTENANTS",
+            "button_link": "shopify://collections/groveland-fire-department-lieutenants"
+          }
+        },
+        "text_block_VDYVcK": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Document_c4b8eb4d-3d9d-43f9-ad02-01570d7538f8.webp",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "Groveland FD Chiefs",
+            "button_link": "shopify://collections/groveland-fire-department-chiefs"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_jFNewG",
+        "text_block_mhXErR",
+        "text_block_VDYVcK"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_HW9t49": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_QWA3Nt": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Document_c4b8eb4d-3d9d-43f9-ad02-01570d7538f8.webp",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "Groveland Admin",
+            "button_link": "shopify://collections/gfd-admin"
+          }
+        },
+        "text_block_Ri8wNG": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Ocoee_Fire_logo.jpg",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "Ocoee Fire Rescue",
+            "button_link": "shopify://collections/ocoee-fire-department-admin"
+          }
+        },
+        "text_block_mFN3ce": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Palm_Bay_FR.jpg",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "Palm Bay Fire Rescue",
+            "button_link": "shopify://collections/palm-bay-fire-rescue"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_QWA3Nt",
+        "text_block_Ri8wNG",
+        "text_block_mFN3ce"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_tbfyJG": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_htCXNC": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/FD-Patch.webp",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "District Fire",
+            "button_link": "shopify://collections/district-fire"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_htCXNC"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_HqqMVB": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_3MegMR": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Reedy-Creek-Improvement-District_Full_54767_jpg.webp",
+            "image_mask": "none",
+            "image_width": 360,
+            "title": "",
+            "text": "",
+            "button_label": "District Fire",
+            "button_link": "shopify://collections/district-fire"
+          }
+        },
+        "text_block_pJTJnP": {
+          "type": "text_block",
+          "disabled": true,
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "North Lauderdale FD",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/north-lauderdale-fire-department"
+          }
+        },
+        "text_block_4tJdUL": {
+          "type": "text_block",
+          "disabled": true,
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 320,
+            "title": "North Miami Beach PD",
+            "text": "",
+            "button_label": "Vew",
+            "button_link": "shopify://collections/north-miami-beach-police-department"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_3MegMR",
+        "text_block_pJTJnP",
+        "text_block_4tJdUL"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_GhDNkP": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_zKgMgV": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Oakland Park Fire Rescue",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/oakland-park-fire-rescue"
+          }
+        },
+        "text_block_Jqtzm6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 340,
+            "title": "Palm Beach Gardens PD",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/palm-beach-gardens"
+          }
+        },
+        "text_block_FBNigJ": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Plantation FD",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/plantation-fire-department"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_zKgMgV",
+        "text_block_Jqtzm6",
+        "text_block_FBNigJ"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_bfRx9c": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_78rWxp": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Plantation PD",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/plantation-pd"
+          }
+        },
+        "text_block_z6RNWT": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "Sunrise PD",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/sunrise-pd"
+          }
+        },
+        "text_block_RhW3an": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "Tamarac Fire Rescue",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/tamarac-fire-dept"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_78rWxp",
+        "text_block_z6RNWT",
+        "text_block_RhW3an"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "text_columns_8f86iE",
+    "text_columns_HW9t49",
+    "text_columns_tbfyJG",
+    "text_columns_HqqMVB",
+    "text_columns_GhDNkP",
+    "text_columns_bfRx9c"
+  ]
+}

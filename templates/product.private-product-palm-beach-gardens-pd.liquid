@@ -1,0 +1,13 @@
+{%if customer.tags contains 'Palm Beach Gardens PD' or customer.tags contains 'palm beach gardens pd'%}
+
+  {% section 'main-product' %}
+  {% section 'product-recommendations' %}
+	{% section 'recently-viewed' %}
+	{% section 'collection-return' %}
+
+
+{% else %}
+
+	{{ pages.no-access.content }}
+
+{% endif %}

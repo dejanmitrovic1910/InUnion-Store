@@ -1,0 +1,144 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_jTRi76": {
+      "type": "slideshow",
+      "blocks": {
+        "image_EkeAiN": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "CONTACT",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-left",
+            "image": "shopify://shop_images/HERO_Embroidery.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_EkeAiN"
+      ],
+      "settings": {
+        "section_height": "650px",
+        "mobile_height": "auto",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "text_columns_Wwy8hW": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_AxXRMK": {
+          "type": "text_block",
+          "disabled": true,
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/INU-Icons-01.webp",
+            "image_mask": "none",
+            "image_width": 140,
+            "title": "BROWARD",
+            "text": "<p>In Unison Apparel</p><p>2085 North University Drive,<br/>Sunrise, Florida, 33322</p><p>contact@inunisonkids.com</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_JK7QQy": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/INU-Icons-02.webp",
+            "image_mask": "none",
+            "image_width": 140,
+            "title": "Phone",
+            "text": "<p></p><p>Orlando: 321-295-7293</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_9DwpYq": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/INU-Icons-01.webp",
+            "image_mask": "none",
+            "image_width": 140,
+            "title": "Orlando",
+            "text": "<p>In Unison Orlando</p><p>6957 University Blvd.<br/>Winter Park, Florida, 32792</p><p>trace@inunisonapparel.com</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_AxXRMK",
+        "text_block_JK7QQy",
+        "text_block_9DwpYq"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "settings": {
+        "title": "Get In Touch with us",
+        "text": "",
+        "show_phone": true,
+        "narrow_column": true
+      }
+    },
+    "rich-text": {
+      "type": "rich-text",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>In Unison prides itself in delivering excellent customer service and we strive to provide the best overall value for our customers. Our manufacturers have been carefully selected based on their quality of goods and leadership in the uniform industry. Both the manufacturer and In Unison guarantee their quality.</p><p><em>Thank You!</em></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_jTRi76",
+    "text_columns_Wwy8hW",
+    "form",
+    "rich-text"
+  ]
+}

@@ -1,0 +1,13 @@
+{%if customer.tags contains 'Groveland FD' or customer.tags contains 'groveland fd'%}
+
+  {% section 'main-product' %}
+  {% section 'product-recommendations' %}
+	{% section 'recently-viewed' %}
+	{% section 'collection-return' %}
+
+
+{% else %}
+
+	{{ pages.no-access.content }}
+
+{% endif %}

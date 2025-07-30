@@ -1,0 +1,506 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_PcRzCd": {
+      "type": "slideshow",
+      "blocks": {
+        "image_qhnE8N": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/HERO_RESIZE_thumbsUp.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_qhnE8N"
+      ],
+      "settings": {
+        "section_height": "550px",
+        "mobile_height": "400px",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_Vfm6zT": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_McdBqr": {
+          "type": "heading",
+          "settings": {
+            "title": "Tactical Uniforms"
+          }
+        },
+        "text_FqmVd9": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Our primary focus is on the public sector, servicing the need of Law Enforcement, Military, Fire, EMS, and Security. We understand the demanding nature of your profession, so we pride ourselves on working closely with each of our agencies to provide them a tailor-made uniform based on their particular needs and requirements. Our service is comprised by a retail operation, a full-service web portal, and a task management and communication system to better help our departments manage their orders and inventory.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_McdBqr",
+        "text_FqmVd9"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_and_image_AcrLW6": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/unnamed.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Tactical Basics",
+        "text": "<p>Essentials that are easy to purchase</p>",
+        "button_label": "Shop Now",
+        "button_link": "shopify://collections/tactical-basics",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "featured_collection_UyFURE": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Featured collection",
+        "home_featured_products": "public-safety-generic-items",
+        "per_row": 4,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "slideshow_QYfQXU": {
+      "type": "slideshow",
+      "blocks": {
+        "image_XBqgHe": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "FIRE DEPARTMENT",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/HERO_FIRE.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_XBqgHe"
+      ],
+      "settings": {
+        "section_height": "550px",
+        "mobile_height": "auto",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "slideshow_9N7iRd": {
+      "type": "slideshow",
+      "blocks": {
+        "image_iFhy6c": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "LAW ENFORCEMENT",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/Police-Academy-Graduation-3-700.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_iFhy6c"
+      ],
+      "settings": {
+        "section_height": "550px",
+        "mobile_height": "auto",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "slideshow_WMFxQh": {
+      "type": "slideshow",
+      "blocks": {
+        "image_HfePcf": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "MILITARY",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/MILITARY.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_HfePcf"
+      ],
+      "settings": {
+        "section_height": "550px",
+        "mobile_height": "auto",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "contact_form_c97jbD": {
+      "type": "contact-form",
+      "settings": {
+        "title": "Contact us",
+        "text": "",
+        "show_phone": true,
+        "narrow_column": true
+      }
+    },
+    "slideshow_wenQMK": {
+      "type": "slideshow",
+      "blocks": {
+        "image_6QjCY3": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/Factory-Work.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_6QjCY3"
+      ],
+      "settings": {
+        "section_height": "450px",
+        "mobile_height": "auto",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "logo_list_7rRtQF": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_mt3HHY": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0021_5.11.webp",
+            "link": ""
+          }
+        },
+        "logo_image_pCUUnh": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0020_Bayly-Hats.webp",
+            "link": ""
+          }
+        },
+        "logo_image_6yzFnD": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0019_Blackinton.webp",
+            "link": ""
+          }
+        },
+        "logo_image_933ji9": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0018_Boston-Leather.webp",
+            "link": ""
+          }
+        },
+        "logo_image_bWGKX6": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0017_Cornerstone.webp",
+            "link": ""
+          }
+        },
+        "logo_image_zjX8xA": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/1690578198796.png",
+            "link": ""
+          }
+        },
+        "logo_image_qUi3dP": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0015_Layer-1.webp",
+            "link": ""
+          }
+        },
+        "logo_image_xTGqWL": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0014_Horace-Small.webp",
+            "link": ""
+          }
+        },
+        "logo_image_xYDp3G": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0012_Merrell-Tactical.webp",
+            "link": ""
+          }
+        },
+        "logo_image_dzwYjw": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0013_Liberty_1ceb1dbd-18f2-4ab8-9235-2693f0066530.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_mt3HHY",
+        "logo_image_pCUUnh",
+        "logo_image_6yzFnD",
+        "logo_image_933ji9",
+        "logo_image_bWGKX6",
+        "logo_image_zjX8xA",
+        "logo_image_qUi3dP",
+        "logo_image_xTGqWL",
+        "logo_image_xYDp3G",
+        "logo_image_dzwYjw"
+      ],
+      "settings": {
+        "title": "Trusted Partners",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "logo_list_B7Ux9C": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_zaEmDP": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0011_original-swat.webp",
+            "link": ""
+          }
+        },
+        "logo_image_HCbXmJ": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/petzl.webp",
+            "link": ""
+          }
+        },
+        "logo_image_WAWTb6": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0010_Propper.webp",
+            "link": ""
+          }
+        },
+        "logo_image_deAaMy": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0009_R-Heroes-USA.webp",
+            "link": ""
+          }
+        },
+        "logo_image_qtm3Ur": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0008_Reeves.webp",
+            "link": ""
+          }
+        },
+        "logo_image_bL6xnj": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Rothco.webp",
+            "link": ""
+          }
+        },
+        "logo_image_LT6EH8": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/safariland.webp",
+            "link": ""
+          }
+        },
+        "logo_image_cVbbHK": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Salomon_b079d3f9-693e-4039-b898-0e803eaff2b7.webp",
+            "link": ""
+          }
+        },
+        "logo_image_zhQMdd": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0007_Samuel-Broome.webp",
+            "link": ""
+          }
+        },
+        "logo_image_cmPcCr": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0006_SmithWarren.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_zaEmDP",
+        "logo_image_HCbXmJ",
+        "logo_image_WAWTb6",
+        "logo_image_deAaMy",
+        "logo_image_qtm3Ur",
+        "logo_image_bL6xnj",
+        "logo_image_LT6EH8",
+        "logo_image_cVbbHK",
+        "logo_image_zhQMdd",
+        "logo_image_cmPcCr"
+      ],
+      "settings": {
+        "title": "",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "logo_list_WWiJYz": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_DUeMA8": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0005_ssclogo-copy.webp",
+            "link": ""
+          }
+        },
+        "logo_image_UizAfj": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0004_Tact-Squad-United.webp",
+            "link": ""
+          }
+        },
+        "logo_image_JEGr7Y": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/ALL_Vendors_0003_Thorogood_5d135a07-16bc-44ee-b740-7f45145bbc42.webp",
+            "link": ""
+          }
+        },
+        "logo_image_iJndfn": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/0001_Under-Armour.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_DUeMA8",
+        "logo_image_UizAfj",
+        "logo_image_JEGr7Y",
+        "logo_image_iJndfn"
+      ],
+      "settings": {
+        "title": "",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_PcRzCd",
+    "rich_text_Vfm6zT",
+    "text_and_image_AcrLW6",
+    "featured_collection_UyFURE",
+    "slideshow_QYfQXU",
+    "slideshow_9N7iRd",
+    "slideshow_WMFxQh",
+    "contact_form_c97jbD",
+    "slideshow_wenQMK",
+    "logo_list_7rRtQF",
+    "logo_list_B7Ux9C",
+    "logo_list_WWiJYz"
+  ]
+}

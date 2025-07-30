@@ -1,0 +1,350 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "text_columns_phfLpn": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_7dVeE7": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/PLC_CaseStudy_Logo-02_eff3d586-814a-40a9-8637-9eca1db96f5b.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "DARN TOUGH",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/darn-tough"
+          }
+        },
+        "text_block_hJ7rFR": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Dakine-Logo_216.png",
+            "image_mask": "none",
+            "image_width": 550,
+            "title": "DAKINE",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://pages/no-content"
+          }
+        },
+        "text_block_adGnCg": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Adidas_Logo.svg",
+            "image_mask": "none",
+            "image_width": 280,
+            "title": "Adidas",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://pages/no-content"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_7dVeE7",
+        "text_block_hJ7rFR",
+        "text_block_adGnCg"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_NGbNfy": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_CBAj63": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/black_logo_x40_2x_ad002c04-8eb8-4870-be38-298b40f5c45f.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "NexBelt",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/nex-belt"
+          }
+        },
+        "text_block_Rt3BwW": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/descarga.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "TIMBERLAND",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/timberlam"
+          }
+        },
+        "text_block_bTzAx8": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/GDEFYYER.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "GRAVITY DEFYER",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/gravity-defyer"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_CBAj63",
+        "text_block_Rt3BwW",
+        "text_block_bTzAx8"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_hy8FhV": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_qCzGgV": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Thorogood_logo.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "THOROGOOD",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/thorogood"
+          }
+        },
+        "text_block_9V4nAk": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/dansko-logo-png-transparent.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "DANSKO",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/dansko"
+          }
+        },
+        "text_block_AkNthN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Fjallraven_logo_svg.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "FJALL RAVEN",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/fjall-raven"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_qCzGgV",
+        "text_block_9V4nAk",
+        "text_block_AkNthN"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_H8ix7U": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_GDcENN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/vionic-shoes-logo-vector.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "VIONIC",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/vionic"
+          }
+        },
+        "text_block_NWhMxV": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/klogsLogo_1200x1200_13e32a22-5597-47d9-8310-28786869ed02.webp",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "KLOGS",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/klogs"
+          }
+        },
+        "text_block_XHN9Db": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Fitflop-logo.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "FITFLOP",
+            "text": "",
+            "button_label": "View All",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_GDcENN",
+        "text_block_NWhMxV",
+        "text_block_XHN9Db"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_NxNkfw": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_6H8ttK": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/CHACO_2.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Chaco",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/chaco"
+          }
+        },
+        "text_block_bMN9qd": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/CAT_af059866-1797-432a-a645-90227af1a9ed.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "CAT",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/cat"
+          }
+        },
+        "text_block_yjk6kn": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Carhartt-Logo.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "CARHARTT",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/carhartt"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_6H8ttK",
+        "text_block_bMN9qd",
+        "text_block_yjk6kn"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_WEhyEp": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_bbRGM7": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/e5b75e638300f20396b86bcfe04de439.w2500.h2500._RO1249_1_0_0_0_0_0_0_0_0_15_FMpng.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Blenders",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/blender"
+          }
+        },
+        "text_block_ygd7mm": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/images_4f983c98-f4ae-4c3a-a8aa-8c9800a868a1.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "KEEN",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/keen"
+          }
+        },
+        "text_block_rLeKtw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/suncloud_11d42a75-744f-42e3-9fbe-bf9678165698.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "SUNCLOUD",
+            "text": "",
+            "button_label": "View All",
+            "button_link": "shopify://collections/suncloud"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_bbRGM7",
+        "text_block_ygd7mm",
+        "text_block_rLeKtw"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "text_columns_phfLpn",
+    "text_columns_NGbNfy",
+    "text_columns_hy8FhV",
+    "text_columns_H8ix7U",
+    "text_columns_NxNkfw",
+    "text_columns_WEhyEp"
+  ]
+}

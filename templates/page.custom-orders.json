@@ -1,0 +1,177 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_PcRzCd": {
+      "type": "slideshow",
+      "blocks": {
+        "image_qhnE8N": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Custom Orders",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-left",
+            "image": "shopify://shop_images/HERO_Embroidery.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_qhnE8N"
+      ],
+      "settings": {
+        "section_height": "550px",
+        "mobile_height": "400px",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_AcrLW6": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/0001_Screenprinting.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "Service",
+        "title": "SCREENPRINTING",
+        "text": "<p>We are devoted to offering the best silkscreen printing to all of our clients, from small quantity orders of 12 pieces all the way through large contract business orders that can include up to 20,000 units per day.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_qLbrCA": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/0000_Sublimation.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "Service",
+        "title": "SUBLIMATION",
+        "text": "<p>Dye-sublimation printing is a digital printing technology using full color artwork that works with polyester and polymer coated substrates. This process is commonly used for decorating apparel, signs and banners, as well as novelty items such as cell phone covers, plaques, coffee mugs, and other items with sublimation-friendly surfaces. *Please note that sublimation printing will only work on white 100% polyester fabrics.<br/></p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_zbEjx8": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/0004_Embroidery.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "Service",
+        "title": "EMBROIDERY",
+        "text": "<p>Our embroidery is ready to take on any type of job! With over 64 embroidery heads we offer our outstanding embroidery services with a fast turnaround time. We offer embroidery on shirts, hats, bags, towels, blankets and more. For your added convenience, we also offer graphic design and digitizing to ensure that your logo looks perfect.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_RBVGGK": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/0006_Heatpress.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "Service",
+        "title": "VINYL HEAT PRESS",
+        "text": "<p>Custom made shirt come to life with digital transfers. We offer press on vinyl t-shirt printing and transfer printing for lights and darks. This is the perfect solution for graphics that are bold and have clean cut lines. Team roster numbers look sharp using our huge selection of vinyl colors specifically created for synthetic athletic jerseys.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_7rqWUA": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/0006_Heatpress.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "Service",
+        "title": "PROMOTIONAL PRODUCTS",
+        "text": "<p>With over 300,000 promotional items to chose from we are sure to have exactly what you need for your next event or campaign!</p>",
+        "button_label": "Learn More",
+        "button_link": "shopify://pages/inunison-corporate-page",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "contact_form_H6GqxW": {
+      "type": "contact-form",
+      "settings": {
+        "title": "Contact us",
+        "text": "",
+        "show_phone": true,
+        "narrow_column": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_PcRzCd",
+    "text_and_image_AcrLW6",
+    "text_and_image_qLbrCA",
+    "text_and_image_zbEjx8",
+    "text_and_image_RBVGGK",
+    "text_and_image_7rqWUA",
+    "contact_form_H6GqxW"
+  ]
+}

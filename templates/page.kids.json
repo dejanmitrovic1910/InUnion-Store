@@ -1,0 +1,374 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "slideshow_PcRzCd": {
+      "type": "slideshow",
+      "blocks": {
+        "image_qhnE8N": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/AdobeStock_277899237.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_qhnE8N"
+      ],
+      "settings": {
+        "section_height": "550px",
+        "mobile_height": "400px",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_Vfm6zT": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_McdBqr": {
+          "type": "heading",
+          "settings": {
+            "title": "School Uniforms"
+          }
+        },
+        "text_FqmVd9": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>In Unison was founded by two former school teachers who understand the needs of parents, students, and faculty alike. It is this foundation on which In Unison is built and lets us continue to grow along with our schools. In Unison School Apparel is a family-owned and operated retail business that opened in February 1998. With a primary focus on customer service, In Unison delivers top quality products at affordable prices.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_McdBqr",
+        "text_FqmVd9"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "page_sections_kids_zhHpKN": {
+      "type": "page-sections-kids",
+      "blocks": {
+        "custom_html_pqngxE": {
+          "type": "custom-html",
+          "settings": {
+            "full_width": false,
+            "space_around": false,
+            "code": "<div style=\"text-align:center\">\n<h2> SEARCH FOR YOUR SCHOOL</h2>\n\n<img style=\"max-width: 100px; display:block; margin: 0 auto 15px;\" src=\"https://cdn.shopify.com/s/files/1/0522/0194/7313/files/INU_School.gif?v=1622833181\">\n\n  <select id=\"school-opt\">\n<option value=\"\">\nPlease Select School\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/avant-garde-academy\">\nAvant Garde Academy\n</option>\n<option value=\"https://inunisongroup.com/collections/banyan-elementary-school\">\nBanyan Elementary\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/bethlehem-junior-academy\">\nBethlehem Junior Academy\n    </option>  \n<option value=\"https://inunisonapparel.myshopify.com/collections/bethlehem-preschool\">\nBethlehem Preschool\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/bishop-mack-prep-school\">\nBishop Mack Prep\n    </option>\n<option value=\"https://inunisongroup.com/collections/boyd-anderson-military-leadership-academy\">\nBoyd Anderson Military Leadership Academy  \n       </option>\n<option value=\"https://inunisongroup.com/collections/championship-academy\">\nChampionship Academy CAD Davie\n    </option>\n<option value=\"https://inunisongroup.com/collections/discovery-elementary\">\nDiscovery Elementary\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/dolphin-bay-elementary\">\nDolphin Bay Elementary\n    </option>   \n<option value=\"https://inunisonapparel.myshopify.com/collections/donna-klein-jewish-academy\">\nDonna Klein Jewish Academy\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/hollywood-hills-military-academy\">\nEntrepreneur & Leadership Military Academy at Hollywood Hills\n    </option> \n<option value=\"https://inunisonapparel.myshopify.com/collections/imagine-broward\">\nImagine Broward\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/imagine-chancellor-school\">\nImagine Chancellor\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/imagine-north-port\">\nImagine North Port\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/imagine-palmer-ranch\">\nImagine Palmer Ranch\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/imagine-plantation\">\nImagine Plantation\n    </option>     \n<option value=\"https://inunisonapparel.myshopify.com/collections/imagine-weston\">\nImagine Weston\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/indian-trace-elementary\">\nIndian Trace Elementary\n</option>\n<option value=\"https://inunisongroup.com/collections/landmark-christian-school-1?_pos=1&_psq=landmark&_ss=e&_v=1.0\">\nLandmark Christian School\n    </option>\n<option value=\"https://inunisongroup.com/collections/millennium-collegiate-academy\">\nMillennium Collegiate Academy\n     </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/park-springs-elementary\">\nPark Springs Elementary\n    </option>    \n    <option value=\"https://inunisongroup.com/collections/silver-shores-elementary\">\nSilver Shores Elementary\n    </option>\n<option value=\"https://inunisonapparel.myshopify.com/collections/scsa\">\nSouth Charlotte S.T.E.M. Academy\n\n    </option>  \n   </select>\n\n</div>"
+          }
+        }
+      },
+      "block_order": [
+        "custom_html_pqngxE"
+      ],
+      "settings": {
+        "page_title_enable": false,
+        "page_content_enable": false
+      }
+    },
+    "text_and_image_AcrLW6": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/BasicHero_new.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "UNEMBROIDERED ScHOOL BASICS",
+        "text": "<p>Same great styles, without the logos</p>",
+        "button_label": "Shop Now",
+        "button_link": "shopify://collections/unembroidered",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_qLbrCA": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/Screen_Shot_2021-03-18_at_3.11.06_PM.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Our Mission",
+        "text": "<p>In Unison School Apparel is committed to providing high quality, well-constructed garments while conveniently servings its schools and their families.</p><p>In Unison School Apparel believes in the affordability of school uniforms. We stand behind each and every one of our products because we also believe in the quality of our clothes. We want our uniforms to bring the focus back on learning, helping children build individual mental and social character while exhibiting school pride.<br/></p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "logo_list_9ktMrG": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_QHYUGD": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0000_Avant-Garde.png",
+            "link": "shopify://collections/avant-garde-academy"
+          }
+        },
+        "logo_image_9aTtwa": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Banyan.webp",
+            "link": "shopify://collections/banyan-elementary-school"
+          }
+        },
+        "logo_image_QwX8bJ": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0011_Bethlehem-JA.png",
+            "link": "shopify://collections/bethlehem-junior-academy"
+          }
+        },
+        "logo_image_FWRVUz": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0009_Bethlehem-PreS.png",
+            "link": "shopify://collections/bethlehem-preschool"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_QHYUGD",
+        "logo_image_9aTtwa",
+        "logo_image_QwX8bJ",
+        "logo_image_FWRVUz"
+      ],
+      "settings": {
+        "title": "FIND YOUR SCHOOL",
+        "logo_opacity": 76,
+        "divider": false
+      }
+    },
+    "logo_list_xCpCYt": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_46LT8r": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/download_1400x_40f7e771-a26a-44ac-9e54-fce616a9995c.jpg",
+            "link": "shopify://collections/boyd-anderson-military-leadership-academy"
+          }
+        },
+        "logo_image_haaN4E": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0020_Champ_80a451a9-aaaa-4fb4-b66b-1e550c13cd8c.png",
+            "link": "shopify://collections/championship-academy"
+          }
+        },
+        "logo_image_WdCWia": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/DiscoveryElementaryLogo.png",
+            "link": "shopify://collections/discovery-elementary"
+          }
+        },
+        "logo_image_tqGR9K": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0005_Dolphin-Bay.png",
+            "link": "shopify://collections/dolphin-bay-elementary"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_46LT8r",
+        "logo_image_haaN4E",
+        "logo_image_WdCWia",
+        "logo_image_tqGR9K"
+      ],
+      "settings": {
+        "title": "",
+        "logo_opacity": 76,
+        "divider": false
+      }
+    },
+    "logo_list_TMB6e9": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_BDJB3T": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0013_DKJA-Logo.png",
+            "link": "shopify://collections/donna-klein-jewish-academy"
+          }
+        },
+        "logo_image_NnM9gy": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/images_936eb86e-17bc-4583-ba55-a1e4e06f5ed3.png",
+            "link": "shopify://collections/hollywood-hills-military-academy"
+          }
+        },
+        "logo_image_fhfPNe": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0003_Indian-Trace-Elem.png",
+            "link": "shopify://collections/indian-trace-elementary"
+          }
+        },
+        "logo_image_YYN6jg": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0008_Imagine-Schools-Broward.png",
+            "link": "shopify://collections/imagine-broward"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_BDJB3T",
+        "logo_image_NnM9gy",
+        "logo_image_fhfPNe",
+        "logo_image_YYN6jg"
+      ],
+      "settings": {
+        "title": "",
+        "logo_opacity": 76,
+        "divider": false
+      }
+    },
+    "logo_list_wprGDq": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_KteFhw": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0008_Imagine-Schools-Chancellor.png",
+            "link": "shopify://collections/imagine-chancellor-school"
+          }
+        },
+        "logo_image_fCma6A": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/touchstone_stickers_cropped.jpg",
+            "link": "shopify://collections/imagine-north-port"
+          }
+        },
+        "logo_image_WGwAP8": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Imagine-AT-Palmer_Ranch.jpg",
+            "link": "shopify://collections/imagine-palmer-ranch"
+          }
+        },
+        "logo_image_bA7CfL": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0008_Imagine-Schools-Plantation.png",
+            "link": "shopify://collections/imagine-plantation"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_KteFhw",
+        "logo_image_fCma6A",
+        "logo_image_WGwAP8",
+        "logo_image_bA7CfL"
+      ],
+      "settings": {
+        "title": "",
+        "logo_opacity": 76,
+        "divider": false
+      }
+    },
+    "logo_list_EW7RVT": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_hphWMC": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/d2a3ed7c-9922-4fb5-8b97-2ffa7c4f32fe.gif",
+            "link": "shopify://collections/landmark-christian-school-1"
+          }
+        },
+        "logo_image_7xGYTy": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0002_Millennium-CA.png",
+            "link": "shopify://collections/millennium-collegiate-academy"
+          }
+        },
+        "logo_image_6HL8Dm": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0006_Park-Spring-Elementary.png",
+            "link": "shopify://collections/park-springs-elementary"
+          }
+        },
+        "logo_image_wr7wCG": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/School-Logos_WebReady__0001_silver_shores_logo_tp.png",
+            "link": "shopify://collections/silver-shores-elementary"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_hphWMC",
+        "logo_image_7xGYTy",
+        "logo_image_6HL8Dm",
+        "logo_image_wr7wCG"
+      ],
+      "settings": {
+        "title": "",
+        "logo_opacity": 76,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_PcRzCd",
+    "rich_text_Vfm6zT",
+    "page_sections_kids_zhHpKN",
+    "text_and_image_AcrLW6",
+    "text_and_image_qLbrCA",
+    "logo_list_9ktMrG",
+    "logo_list_xCpCYt",
+    "logo_list_TMB6e9",
+    "logo_list_wprGDq",
+    "logo_list_EW7RVT"
+  ]
+}

@@ -1,0 +1,9 @@
+{%if customer.tags contains 'Sunrise PD' or customer.tags contains 'sunrise pd'%}
+  {%- section 'collection-header' -%}
+  {%- section 'main-collection' -%}
+
+{%else%}
+
+{{ pages.no-access.content }}
+
+{%endif%}

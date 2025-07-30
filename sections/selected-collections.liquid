@@ -1,0 +1,58 @@
+{% assign selected_collections = "
+  groveland-fire-department,
+  groveland-fd-lieutenants,
+  groveland-fire-department-chiefs,
+  groveland-fire-department-admin,
+  coconut-creek-fire-department,
+  coconut-creek-pd,
+  davie-fire-rescue,
+  coral-springs-police-department,
+  lauderhill-fd,
+  lauderhill-pd,
+  light-house-point-pd,
+  lauderhill-city-rangers,
+  margate-pd,
+  north-lauderdale-fire-department,
+  north-miami-beach-police-department,
+  oakland-park-fire-rescue,
+  palm-beach-gardens,
+  plantation-fire-department,
+  plantation-pd,
+  sunrise-pd,
+  tamarac-fire-dept
+" | split: "," | map: "strip" %}
+
+<div class="collections-grid">
+  <div class="grid">
+    {% for handle in selected_collections %}
+      {% assign collection = collections[handle] %}
+      {% if collection %}
+        <div class="collection-card">
+          <a href="{{ collection.url }}">
+            {% if collection.image %}
+              <img src="{{ collection.image | image_url: 'medium' }}" alt="{{ collection.title }}">
+            {% endif %}
+            <h2>{{ collection.title }}</h2>
+          </a>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+
+<style>
+  .grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+  }
+  .collection-card {
+    width: 200px;
+    text-align: center;
+  }
+  .collection-card img {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+</style>

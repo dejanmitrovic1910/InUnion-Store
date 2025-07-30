@@ -1,0 +1,144 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_PcRzCd": {
+      "type": "slideshow",
+      "blocks": {
+        "image_qhnE8N": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Branded Merchandise",
+            "title_size": 80,
+            "subheading": "Make your company look its best.",
+            "link": "https://inunison.espwebsite.com/",
+            "link_text": "Get Started",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#1d398c",
+            "text_align": "vertical-center horizontal-left",
+            "image": "shopify://shop_images/HERO_Corporate.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_qhnE8N"
+      ],
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "400px",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_pg7iBp": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Wy6gn4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Want to be first choice for your customer?  Give them something tangible to remind them of you over and over again!  Promotional products are a form of repetitive marketing, and the more your market sees your brand, the more likely they are to contact you for your services. Whether you are looking for a specific item or just browsing for ideas, this is your one-stop source!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Wy6gn4"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_and_image_AcrLW6": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/events-bottles_orig.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Branding",
+        "text": "<p>Stand out! With our personalized branding service, we can share your brand or personal message through a variety of custom promotional products! With over 30,000 promotional items to chose from we are sure to have exactly what you need for your next event or campaign!</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_qLbrCA": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/thumb-1.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "TRADE SHOW",
+        "text": "<p>Dress up your table display for a retail presentation, trade show, convention or other marketing or social activity or event with colorful lanyards, clips, keychains, and banners! Choose from a variety of sizes -- 2' x 4', 3' x 10', 3' x 6', 3' x 8', 4' x 6', 4' x 8' or 4' x 10' -- all created with tough 18 ounce vinyl. Design features include reinforced grommets- great for indoor and outdoor displays! Add your school, sports team, organization, or company logo, emblem or message for your own custom display!</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_zbEjx8": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/thumb.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "BRANDED PRODUCTS",
+        "text": "<p>Whether you need promotional items for your next marketing campaign or are planning an event and would like personalized gifts, we customize all types of accessories. From pens and cell-phone cases to towels and umbrellas, we can help you add that extra touch to your image. With over 30,000 accessories to choose from, we are sure to have the perfect accessory for your brand!</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_PcRzCd",
+    "rich_text_pg7iBp",
+    "text_and_image_AcrLW6",
+    "text_and_image_qLbrCA",
+    "text_and_image_zbEjx8"
+  ]
+}
