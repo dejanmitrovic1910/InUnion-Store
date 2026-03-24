@@ -7,7 +7,7 @@
     </div>
   {%- endif -%}
 
-  <div class="grid{% unless section.blocks.size == 5 %} grid--uniform{% endunless %} grid--flush-bottom">
+  <div class="grid{% unless section.blocks.size == 5 %} grid--uniform{% endunless %} grid--flush-bottom custom-grid">
     {%- liquid
       assign grid_item_width = 'medium-up--one-third'
       case section.blocks.size
@@ -25,22 +25,31 @@
       {%- else -%}
         {%- assign column_width = grid_item_width -%}
       {%- endif -%}
-      <div class="grid__item {{ column_width }} text-{{ section.settings.align_text }}" {{ block.shopify_attributes }} data-aos="row-of-3">
+      <div
+        class="grid__item {{ column_width }} text-{{ section.settings.align_text }}"
+        {{ block.shopify_attributes }}
+        data-aos="row-of-3"
+      >
         {%- if block.settings.enable_image -%}
           <div style="{% if section.settings.align_text == 'center' %}margin: 0 auto;{% endif %} max-width: {{ block.settings.image_width }}px;">
             {%- if block.settings.button_link != blank -%}
               <a href="{{ block.settings.button_link }}">
             {%- endif -%}
             {%- if block.settings.image != blank -%}
-              <div class="image-wrap text-spacing {% if block.settings.image_mask != 'none' %}svg-mask svg-mask--{{ block.settings.image_mask }}{% endif %}" style="height: 0; padding-bottom: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+              <div
+                class="image-wrap text-spacing {% if block.settings.image_mask != 'none' %}svg-mask svg-mask--{{ block.settings.image_mask }}{% endif %}"
+                style="height: 0; padding-bottom: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;"
+              >
                 {%- render 'image-element',
                   img: block.settings.image,
                   sizeVariable: column_width,
-                  widths: '180, 360, 540, 720, 900, 1080',
+                  widths: '180, 360, 540, 720, 900, 1080'
                 -%}
               </div>
             {%- else -%}
-              <div class="image-wrap text-spacing {% if block.settings.image_mask != 'none' %}svg-mask svg-mask--{{ block.settings.image_mask }}{% endif %}">{{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}</div>
+              <div class="image-wrap text-spacing {% if block.settings.image_mask != 'none' %}svg-mask svg-mask--{{ block.settings.image_mask }}{% endif %}">
+                {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+              </div>
             {%- endif -%}
             {%- if block.settings.button_link != blank -%}
               </a>
@@ -62,6 +71,55 @@
     {%- endfor -%}
   </div>
 </div>
+
+<script>
+  function checkColumnHeights() {
+    var customerIsLoggedIn = {% if customer %}true{% else %}false{% endif %};
+    console.log("customerIsLoggedIn", customerIsLoggedIn);
+    const textColumns = document.querySelectorAll('.page-width .grid__item:not(.hidden)');
+
+    textColumns.forEach((column) => {
+      const images = column.querySelectorAll('a');
+      let hasHiddenImage = false;
+
+      images.forEach((img) => {
+        if(customerIsLoggedIn) {
+          if (img.style.display === 'none') {
+            hasHiddenImage = true;
+          }
+          if(img.href.includes("/collections/tactical-basics")) {
+            hasHiddenImage = true;
+          }
+        } else {
+          if(!img.href.includes("/collections/tactical-basics")) {
+            hasHiddenImage = true;
+          }
+        }
+      });
+
+
+      if (hasHiddenImage) {
+        column.classList.add('hidden');
+      } else {
+        column.classList.remove('hidden');
+      }
+    });
+  }
+
+  checkColumnHeights();
+
+  setTimeout(checkColumnHeights, 100);
+
+  window.addEventListener('load', checkColumnHeights);
+
+  document.addEventListener('DOMContentLoaded', checkColumnHeights);
+</script>
+
+<style>
+  .hidden {
+    display: none;
+  }
+</style>
 
 {%- if section.settings.divider -%}</div>{%- endif -%}
 
@@ -231,3 +289,11 @@
   }
 }
 {% endschema %}
+
+
+<style>
+  .custom-grid{
+    display: flex;
+    flex-wrap: wrap;
+  }
+</style>

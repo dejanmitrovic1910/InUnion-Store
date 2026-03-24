@@ -1,0 +1,77 @@
+{% assign easylockdownLocationsCan = '' | split: ',' %}{% assign easylockdownLocationsCannot = '' | split: ',' %}{% assign easylockdownPasswordItems = '' | split: ',' %}
+{% assign easylockdownNow = 'now' | date:'%s' | times: 1 %}{% assign easylockdownNowWeekDay = easylockdownNow | date:'%u' %}{% assign easylockdownNowMonthDay = easylockdownNow | date:'%d' %}{% assign easylockdownNowHM = easylockdownNow | date:'%H%M' | times: 1 %}{% if customer %}{% assign easylockdownPlacedOrder = customer.orders.first.created_at | date:'%s' %}{% assign easylockdownOldestPlacedOrder = customer.orders.last.created_at | date:'%s' %}{% assign easylockdownDateDifference = easylockdownNow | minus: easylockdownPlacedOrder %}{% endif %}
+{% for t in customer.tags %}
+{% assign tag = t | downcase %}
+{% if tag == 'palm bay fr' %}{% assign elcTag1 = true %}{% endif %}
+{% if tag == 'ocoee fd' %}{% assign elcTag2 = true %}{% endif %}
+{% if tag == 'groveland fd' %}{% assign elcTag3 = true %}{% endif %}
+{% if tag == 'groveland fd lieutenants' %}{% assign elcTag4 = true %}{% endif %}
+{% if tag == 'groveland fd chiefs' %}{% assign elcTag5 = true %}{% endif %}
+{% if tag == 'groveland fd admin' %}{% assign elcTag6 = true %}{% endif %}
+{% endfor %}
+{% assign easylockdownCollectionsException = false %}
+{% unless easylockdownCollectionsException %}
+{% if easylockdown_filter_collections.id == 312190369988 %}
+{% unless customer %}
+{% if easylockdownRender %}continue{% endif %}{% continue %}
+{% else %}
+{% unless elcTag1 %}{% if easylockdownRender %}continue{% endif %}{% continue %}{% endunless %}
+{% endunless %}
+{% endif %}
+{% endunless %}
+
+{% assign easylockdownCollectionsException = false %}
+{% unless easylockdownCollectionsException %}
+{% if easylockdown_filter_collections.id == 311810228420 %}
+{% unless customer %}
+{% if easylockdownRender %}continue{% endif %}{% continue %}
+{% else %}
+{% unless elcTag2 %}{% if easylockdownRender %}continue{% endif %}{% continue %}{% endunless %}
+{% endunless %}
+{% endif %}
+{% endunless %}
+
+{% assign easylockdownCollectionsException = false %}
+{% unless easylockdownCollectionsException %}
+{% if easylockdown_filter_collections.id == 311497064644 %}
+{% unless customer %}
+{% if easylockdownRender %}continue{% endif %}{% continue %}
+{% else %}
+{% unless elcTag3 %}{% if easylockdownRender %}continue{% endif %}{% continue %}{% endunless %}
+{% endunless %}
+{% endif %}
+{% endunless %}
+
+{% assign easylockdownCollectionsException = false %}
+{% unless easylockdownCollectionsException %}
+{% if easylockdown_filter_collections.id == 311497195716 %}
+{% unless customer %}
+{% if easylockdownRender %}continue{% endif %}{% continue %}
+{% else %}
+{% unless elcTag4 %}{% if easylockdownRender %}continue{% endif %}{% continue %}{% endunless %}
+{% endunless %}
+{% endif %}
+{% endunless %}
+
+{% assign easylockdownCollectionsException = false %}
+{% unless easylockdownCollectionsException %}
+{% if easylockdown_filter_collections.id == 311497228484 %}
+{% unless customer %}
+{% if easylockdownRender %}continue{% endif %}{% continue %}
+{% else %}
+{% unless elcTag5 %}{% if easylockdownRender %}continue{% endif %}{% continue %}{% endunless %}
+{% endunless %}
+{% endif %}
+{% endunless %}
+
+{% assign easylockdownCollectionsException = false %}
+{% unless easylockdownCollectionsException %}
+{% if easylockdown_filter_collections.id == 311522427076 %}
+{% unless customer %}
+{% if easylockdownRender %}continue{% endif %}{% continue %}
+{% else %}
+{% unless elcTag6 %}{% if easylockdownRender %}continue{% endif %}{% continue %}{% endunless %}
+{% endunless %}
+{% endif %}
+{% endunless %}
+

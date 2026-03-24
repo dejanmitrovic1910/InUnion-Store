@@ -54,12 +54,54 @@
             "button_label": "Groveland FD Chiefs",
             "button_link": "shopify://collections/groveland-fire-department-chiefs"
           }
+        },
+        "text_block_H4y4Te": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Document_c4b8eb4d-3d9d-43f9-ad02-01570d7538f8.webp",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "Groveland Admin",
+            "button_link": "shopify://collections/gfd-admin"
+          }
+        },
+        "text_block_U8Jerx": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Ocoee_Fire_logo.jpg",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "Ocoee Fire Rescue",
+            "button_link": "shopify://collections/ocoee-fire-department-admin"
+          }
+        },
+        "text_block_e8Cft9": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Palm_Bay_FR.jpg",
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "",
+            "text": "",
+            "button_label": "Palm Bay Fire Rescue",
+            "button_link": "shopify://collections/palm-bay-fire-rescue"
+          }
         }
       },
       "block_order": [
         "text_block_jFNewG",
         "text_block_mhXErR",
-        "text_block_VDYVcK"
+        "text_block_VDYVcK",
+        "text_block_H4y4Te",
+        "text_block_U8Jerx",
+        "text_block_e8Cft9"
       ],
       "settings": {
         "title": "",
@@ -115,6 +157,59 @@
         "text_block_Ri8wNG",
         "text_block_mFN3ce"
       ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_yGxTQW": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_ArXxLY": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Coral Springs PD",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/coral-springs-police-department"
+          }
+        },
+        "text_block_rHqL6b": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Davie Fire Rescue",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/davie-fire-rescue"
+          }
+        },
+        "text_block_tBmVPV": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 340,
+            "title": "Lauderhill FD",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/lauderhill-fd"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_ArXxLY",
+        "text_block_rHqL6b",
+        "text_block_tBmVPV"
+      ],
+      "disabled": true,
       "settings": {
         "title": "",
         "align_text": "center",
@@ -128,18 +223,43 @@
           "type": "text_block",
           "settings": {
             "enable_image": true,
-            "image": "shopify://shop_images/FD-Patch.webp",
             "image_mask": "none",
             "image_width": 330,
-            "title": "",
+            "title": "Lauderhill PD",
             "text": "",
-            "button_label": "District Fire",
-            "button_link": "shopify://collections/district-fire"
+            "button_label": "View",
+            "button_link": "shopify://collections/lauderhill-pd"
+          }
+        },
+        "text_block_ca9cF6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "Lighthouse Point PD",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/light-house-point-pd"
+          }
+        },
+        "text_block_xHefAB": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 330,
+            "title": "Lauderhill City Rangers",
+            "text": "",
+            "button_label": "View",
+            "button_link": "shopify://collections/lauderhill-city-rangers"
           }
         }
       },
       "block_order": [
-        "text_block_htCXNC"
+        "text_block_htCXNC",
+        "text_block_ca9cF6",
+        "text_block_xHefAB"
       ],
       "disabled": true,
       "settings": {
@@ -155,18 +275,16 @@
           "type": "text_block",
           "settings": {
             "enable_image": true,
-            "image": "shopify://shop_images/Reedy-Creek-Improvement-District_Full_54767_jpg.webp",
             "image_mask": "none",
-            "image_width": 360,
-            "title": "",
+            "image_width": 650,
+            "title": "Margate PD",
             "text": "",
-            "button_label": "District Fire",
-            "button_link": "shopify://collections/district-fire"
+            "button_label": "View",
+            "button_link": "shopify://collections/margate-pd"
           }
         },
         "text_block_pJTJnP": {
           "type": "text_block",
-          "disabled": true,
           "settings": {
             "enable_image": true,
             "image_mask": "none",
@@ -179,7 +297,6 @@
         },
         "text_block_4tJdUL": {
           "type": "text_block",
-          "disabled": true,
           "settings": {
             "enable_image": true,
             "image_mask": "none",
@@ -196,6 +313,7 @@
         "text_block_pJTJnP",
         "text_block_4tJdUL"
       ],
+      "disabled": true,
       "settings": {
         "title": "",
         "align_text": "center",
@@ -311,6 +429,7 @@
     "main",
     "text_columns_8f86iE",
     "text_columns_HW9t49",
+    "text_columns_yGxTQW",
     "text_columns_tbfyJG",
     "text_columns_HqqMVB",
     "text_columns_GhDNkP",
